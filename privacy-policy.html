@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gig Driver — Privacy Policy | Trigger App Labs</title>
+  <style>
+    :root {
+      --bg: #F3F4E9;
+      --card: #FFFDF7;
+      --ink: #242A14;
+      --olive: #414D22;
+      --muted: #586044;
+      --accent: #FF9448;
+      --border: #D6DAC6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141710;
+        --card: #23281E;
+        --ink: #F6F7ED;
+        --olive: #D6F28C;
+        --muted: #C2C9B4;
+        --accent: #FF9448;
+        --border: #3B462F;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+    header {
+      background: #414D22;
+      color: #FFFDF7;
+      border-radius: 20px;
+      padding: 24px 24px;
+      margin-bottom: 20px;
+      border-left: 6px solid var(--accent);
+    }
+    header h1 { margin: 0 0 6px; font-size: 1.75rem; }
+    header p { margin: 0; color: #E5EBCF; font-size: 0.95rem; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      color: var(--olive);
+    }
+    p { margin: 0; }
+    a { color: var(--olive); font-weight: 600; }
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Gig Driver — Privacy Policy</h1>
+      <p>Trigger App Labs &bull; Updated December 17, 2026</p>
+    </header>
+
+    <section>
+      <h2>1. Local-first by design</h2>
+      <p>Gig Driver stores your vehicles, trips, odometer readings, earnings, expenses, receipt images, goals, and preferences locally in private app storage on your phone. Android cloud auto-backup and device-to-device data transfer are disabled in the app manifest so your financial records are not copied automatically without your action.</p>
+    </section>
+
+    <section>
+      <h2>2. Location &amp; mileage tracking</h2>
+      <p>Precise location is accessed only when you start a manual trip or opt in to Automatic drive detection. Distance is calculated in memory from filtered GPS fixes and stored solely as mileage totals and timestamps. Gig Driver never saves route maps, polylines, or GPS coordinate trails. Background location and physical activity permissions are strictly optional and used only when Automatic drive detection is enabled.</p>
+    </section>
+
+    <section>
+      <h2>3. Receipts &amp; on-device text recognition</h2>
+      <p>Receipt photos are stored in private app files. Receipt scanning and payout screenshot scanning use Google ML Kit&rsquo;s bundled on-device Latin text recognition model. While recognition runs on your phone, Google&rsquo;s ML Kit SDK may collect limited technical diagnostics according to Google&rsquo;s ML Kit data disclosure.</p>
+    </section>
+
+    <section>
+      <h2>4. Optional Live Capture &amp; earnings notifications</h2>
+      <p>Live Capture (Android 14+) reads payout text from the window you choose to share while screen sharing is active and never persists screen frames or raw OCR text to storage. Earnings notification detection (off by default) inspects notifications only from supported gig apps and stores only parsed payout amounts, platform names, timestamps, and duplicate-check IDs locally on this phone.</p>
+    </section>
+
+    <section>
+      <h2>5. Optional Bluetooth vehicle linking</h2>
+      <p>If you link a vehicle radio, Gig Driver checks only paired audio devices you select and stores a one-way SHA-256 hash of the radio identifier locally to match trips to the right vehicle. Gig Driver never performs Bluetooth discovery scans.</p>
+    </section>
+
+    <section>
+      <h2>6. Optional Google Drive &amp; exports</h2>
+      <p>No data leaves your phone unless you explicitly connect your own Google Drive account or export a CSV/PDF/ZIP report or portable backup archive using the Android document picker. Portable backup archives are unencrypted ZIP files and exclude OAuth tokens, permissions, and Bluetooth links &mdash; keep exported files in private storage.</p>
+    </section>
+
+    <section>
+      <h2>7. Retention &amp; deletion</h2>
+      <p>Your records remain on this device until you edit or delete them, clear data in Settings &rarr; Data management, or uninstall Gig Driver. Uninstalling removes local app records and local snapshots. Any reports, backups, or synced receipts you placed in your own Google Drive or local Downloads folder must be deleted separately by you.</p>
+    </section>
+
+    <section>
+      <h2>8. Contact</h2>
+      <p>Questions or privacy requests can be sent to Trigger App Labs at <a href="mailto:triggerapplabs@gmail.com">triggerapplabs@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      Gig Driver &bull; Trigger App Labs &bull; <a href="mailto:triggerapplabs@gmail.com">triggerapplabs@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
